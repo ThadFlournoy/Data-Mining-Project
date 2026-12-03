@@ -1,0 +1,21 @@
+{
+ "task": "mortality",
+ "model": "codeattn-full",
+ "seed": 42,
+ "epochs": 10,
+ "params": 743425,
+ "config": "configs/codeattn.json",
+ "layers": 1,
+ "dim": 64,
+ "heads": 4,
+ "dropout": 0.2,
+ "max_codes": 256,
+ "lr": 0.0003,
+ "batch_size": 64,
+ "train_seconds": 332,
+ "val_auroc": 0.8657,
+ "val_auprc": 0.4039,
+ "test_infer_seconds": 1.0,
+ "test_auroc": 0.8727,
+ "test_auprc": 0.3983
+}

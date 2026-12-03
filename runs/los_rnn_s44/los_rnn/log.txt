@@ -1,0 +1,111 @@
+2026-12-02 21:38:30 RNN(
+  (embeddings): ModuleDict(
+    (conditions): Embedding(5623, 128, padding_idx=0)
+    (procedures): Embedding(1726, 128, padding_idx=0)
+    (drugs): Embedding(3737, 128, padding_idx=0)
+  )
+  (linear_layers): ModuleDict()
+  (rnn): ModuleDict(
+    (conditions): RNNLayer(
+      (dropout_layer): Dropout(p=0.5, inplace=False)
+      (rnn): GRU(128, 128, batch_first=True)
+    )
+    (procedures): RNNLayer(
+      (dropout_layer): Dropout(p=0.5, inplace=False)
+      (rnn): GRU(128, 128, batch_first=True)
+    )
+    (drugs): RNNLayer(
+      (dropout_layer): Dropout(p=0.5, inplace=False)
+      (rnn): GRU(128, 128, batch_first=True)
+    )
+  )
+  (fc): Linear(in_features=384, out_features=1, bias=True)
+)
+2026-12-02 21:38:30 Metrics: ['roc_auc', 'pr_auc']
+2026-12-02 21:38:30 Device: cpu
+2026-12-02 21:38:30 
+2026-12-02 21:38:30 Training:
+2026-12-02 21:38:30 Batch size: 64
+2026-12-02 21:38:30 Optimizer: <class 'torch.optim.adam.Adam'>
+2026-12-02 21:38:30 Optimizer params: {'lr': 0.001}
+2026-12-02 21:38:30 Weight decay: 0.0
+2026-12-02 21:38:30 Max grad norm: None
+2026-12-02 21:38:30 Val dataloader: <torch.utils.data.dataloader.DataLoader object at 0x156f5aad0>
+2026-12-02 21:38:30 Monitor: roc_auc
+2026-12-02 21:38:30 Monitor criterion: max
+2026-12-02 21:38:30 Epochs: 10
+2026-12-02 21:38:30 
+2026-12-02 21:38:33 --- Train epoch-0, step-563 ---
+2026-12-02 21:38:33 loss: 0.5228
+2026-12-02 21:38:33 --- Eval epoch-0, step-563 ---
+2026-12-02 21:38:33 roc_auc: 0.5727
+2026-12-02 21:38:33 pr_auc: 0.2421
+2026-12-02 21:38:33 loss: 0.5029
+2026-12-02 21:38:33 New best roc_auc score (0.5727) at epoch-0, step-563
+2026-12-02 21:38:33 
+2026-12-02 21:38:36 --- Train epoch-1, step-1126 ---
+2026-12-02 21:38:36 loss: 0.5037
+2026-12-02 21:38:37 --- Eval epoch-1, step-1126 ---
+2026-12-02 21:38:37 roc_auc: 0.5787
+2026-12-02 21:38:37 pr_auc: 0.2480
+2026-12-02 21:38:37 loss: 0.5033
+2026-12-02 21:38:37 New best roc_auc score (0.5787) at epoch-1, step-1126
+2026-12-02 21:38:37 
+2026-12-02 21:38:40 --- Train epoch-2, step-1689 ---
+2026-12-02 21:38:40 loss: 0.4981
+2026-12-02 21:38:40 --- Eval epoch-2, step-1689 ---
+2026-12-02 21:38:40 roc_auc: 0.5785
+2026-12-02 21:38:40 pr_auc: 0.2529
+2026-12-02 21:38:40 loss: 0.5034
+2026-12-02 21:38:40 
+2026-12-02 21:38:43 --- Train epoch-3, step-2252 ---
+2026-12-02 21:38:43 loss: 0.4927
+2026-12-02 21:38:44 --- Eval epoch-3, step-2252 ---
+2026-12-02 21:38:44 roc_auc: 0.5817
+2026-12-02 21:38:44 pr_auc: 0.2565
+2026-12-02 21:38:44 loss: 0.5034
+2026-12-02 21:38:44 New best roc_auc score (0.5817) at epoch-3, step-2252
+2026-12-02 21:38:44 
+2026-12-02 21:38:47 --- Train epoch-4, step-2815 ---
+2026-12-02 21:38:47 loss: 0.4853
+2026-12-02 21:38:47 --- Eval epoch-4, step-2815 ---
+2026-12-02 21:38:47 roc_auc: 0.5725
+2026-12-02 21:38:47 pr_auc: 0.2452
+2026-12-02 21:38:47 loss: 0.5115
+2026-12-02 21:38:47 
+2026-12-02 21:38:50 --- Train epoch-5, step-3378 ---
+2026-12-02 21:38:50 loss: 0.4807
+2026-12-02 21:38:51 --- Eval epoch-5, step-3378 ---
+2026-12-02 21:38:51 roc_auc: 0.5774
+2026-12-02 21:38:51 pr_auc: 0.2490
+2026-12-02 21:38:51 loss: 0.5122
+2026-12-02 21:38:51 
+2026-12-02 21:38:54 --- Train epoch-6, step-3941 ---
+2026-12-02 21:38:54 loss: 0.4725
+2026-12-02 21:38:54 --- Eval epoch-6, step-3941 ---
+2026-12-02 21:38:54 roc_auc: 0.5830
+2026-12-02 21:38:54 pr_auc: 0.2472
+2026-12-02 21:38:54 loss: 0.5115
+2026-12-02 21:38:54 New best roc_auc score (0.5830) at epoch-6, step-3941
+2026-12-02 21:38:54 
+2026-12-02 21:38:58 --- Train epoch-7, step-4504 ---
+2026-12-02 21:38:58 loss: 0.4666
+2026-12-02 21:38:58 --- Eval epoch-7, step-4504 ---
+2026-12-02 21:38:58 roc_auc: 0.5738
+2026-12-02 21:38:58 pr_auc: 0.2435
+2026-12-02 21:38:58 loss: 0.5235
+2026-12-02 21:38:58 
+2026-12-02 21:39:01 --- Train epoch-8, step-5067 ---
+2026-12-02 21:39:01 loss: 0.4597
+2026-12-02 21:39:01 --- Eval epoch-8, step-5067 ---
+2026-12-02 21:39:01 roc_auc: 0.5688
+2026-12-02 21:39:01 pr_auc: 0.2425
+2026-12-02 21:39:01 loss: 0.5244
+2026-12-02 21:39:01 
+2026-12-02 21:39:05 --- Train epoch-9, step-5630 ---
+2026-12-02 21:39:05 loss: 0.4526
+2026-12-02 21:39:05 --- Eval epoch-9, step-5630 ---
+2026-12-02 21:39:05 roc_auc: 0.5699
+2026-12-02 21:39:05 pr_auc: 0.2462
+2026-12-02 21:39:05 loss: 0.5350
+2026-12-02 21:39:05 Loaded best model

@@ -1,0 +1,15 @@
+{
+ "task": "mortality",
+ "model": "codeattn-full",
+ "seed": 42,
+ "epochs": 10,
+ "params": 1684865,
+ "layers": 2,
+ "dim": 128,
+ "max_codes": 256,
+ "lr": 0.001,
+ "train_seconds": 926,
+ "test_infer_seconds": 2.5,
+ "test_auroc": 0.842,
+ "test_auprc": 0.3462
+}

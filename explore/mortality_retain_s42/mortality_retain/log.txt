@@ -1,0 +1,121 @@
+2026-12-02 22:53:35 RETAIN(
+  (embeddings): ModuleDict(
+    (conditions): Embedding(5623, 128, padding_idx=0)
+    (procedures): Embedding(1726, 128, padding_idx=0)
+    (drugs): Embedding(3737, 128, padding_idx=0)
+  )
+  (linear_layers): ModuleDict()
+  (retain): ModuleDict(
+    (conditions): RETAINLayer(
+      (dropout_layer): Dropout(p=0.5, inplace=False)
+      (alpha_gru): GRU(128, 128, batch_first=True)
+      (beta_gru): GRU(128, 128, batch_first=True)
+      (alpha_li): Linear(in_features=128, out_features=1, bias=True)
+      (beta_li): Linear(in_features=128, out_features=128, bias=True)
+    )
+    (procedures): RETAINLayer(
+      (dropout_layer): Dropout(p=0.5, inplace=False)
+      (alpha_gru): GRU(128, 128, batch_first=True)
+      (beta_gru): GRU(128, 128, batch_first=True)
+      (alpha_li): Linear(in_features=128, out_features=1, bias=True)
+      (beta_li): Linear(in_features=128, out_features=128, bias=True)
+    )
+    (drugs): RETAINLayer(
+      (dropout_layer): Dropout(p=0.5, inplace=False)
+      (alpha_gru): GRU(128, 128, batch_first=True)
+      (beta_gru): GRU(128, 128, batch_first=True)
+      (alpha_li): Linear(in_features=128, out_features=1, bias=True)
+      (beta_li): Linear(in_features=128, out_features=128, bias=True)
+    )
+  )
+  (fc): Linear(in_features=384, out_features=1, bias=True)
+)
+2026-12-02 22:53:35 Metrics: ['roc_auc', 'pr_auc']
+2026-12-02 22:53:35 Device: cpu
+2026-12-02 22:53:35 
+2026-12-02 22:53:35 Training:
+2026-12-02 22:53:35 Batch size: 64
+2026-12-02 22:53:35 Optimizer: <class 'torch.optim.adam.Adam'>
+2026-12-02 22:53:35 Optimizer params: {'lr': 0.001}
+2026-12-02 22:53:35 Weight decay: 0.0
+2026-12-02 22:53:35 Max grad norm: None
+2026-12-02 22:53:35 Val dataloader: <torch.utils.data.dataloader.DataLoader object at 0x16847fa90>
+2026-12-02 22:53:35 Monitor: roc_auc
+2026-12-02 22:53:35 Monitor criterion: max
+2026-12-02 22:53:35 Epochs: 10
+2026-12-02 22:53:35 
+2026-12-02 22:53:41 --- Train epoch-0, step-563 ---
+2026-12-02 22:53:41 loss: 0.1971
+2026-12-02 22:53:41 --- Eval epoch-0, step-563 ---
+2026-12-02 22:53:41 roc_auc: 0.7815
+2026-12-02 22:53:41 pr_auc: 0.2047
+2026-12-02 22:53:41 loss: 0.1924
+2026-12-02 22:53:41 New best roc_auc score (0.7815) at epoch-0, step-563
+2026-12-02 22:53:41 
+2026-12-02 22:53:47 --- Train epoch-1, step-1126 ---
+2026-12-02 22:53:47 loss: 0.1535
+2026-12-02 22:53:48 --- Eval epoch-1, step-1126 ---
+2026-12-02 22:53:48 roc_auc: 0.8124
+2026-12-02 22:53:48 pr_auc: 0.2606
+2026-12-02 22:53:48 loss: 0.1591
+2026-12-02 22:53:48 New best roc_auc score (0.8124) at epoch-1, step-1126
+2026-12-02 22:53:48 
+2026-12-02 22:53:54 --- Train epoch-2, step-1689 ---
+2026-12-02 22:53:54 loss: 0.1426
+2026-12-02 22:53:54 --- Eval epoch-2, step-1689 ---
+2026-12-02 22:53:54 roc_auc: 0.8135
+2026-12-02 22:53:54 pr_auc: 0.2756
+2026-12-02 22:53:54 loss: 0.1489
+2026-12-02 22:53:54 New best roc_auc score (0.8135) at epoch-2, step-1689
+2026-12-02 22:53:54 
+2026-12-02 22:54:00 --- Train epoch-3, step-2252 ---
+2026-12-02 22:54:00 loss: 0.1299
+2026-12-02 22:54:00 --- Eval epoch-3, step-2252 ---
+2026-12-02 22:54:00 roc_auc: 0.8202
+2026-12-02 22:54:00 pr_auc: 0.2884
+2026-12-02 22:54:00 loss: 0.1466
+2026-12-02 22:54:00 New best roc_auc score (0.8202) at epoch-3, step-2252
+2026-12-02 22:54:00 
+2026-12-02 22:54:06 --- Train epoch-4, step-2815 ---
+2026-12-02 22:54:06 loss: 0.1222
+2026-12-02 22:54:07 --- Eval epoch-4, step-2815 ---
+2026-12-02 22:54:07 roc_auc: 0.8185
+2026-12-02 22:54:07 pr_auc: 0.2831
+2026-12-02 22:54:07 loss: 0.1428
+2026-12-02 22:54:07 
+2026-12-02 22:54:13 --- Train epoch-5, step-3378 ---
+2026-12-02 22:54:13 loss: 0.1129
+2026-12-02 22:54:13 --- Eval epoch-5, step-3378 ---
+2026-12-02 22:54:13 roc_auc: 0.8201
+2026-12-02 22:54:13 pr_auc: 0.2968
+2026-12-02 22:54:13 loss: 0.1392
+2026-12-02 22:54:13 
+2026-12-02 22:54:19 --- Train epoch-6, step-3941 ---
+2026-12-02 22:54:19 loss: 0.1075
+2026-12-02 22:54:19 --- Eval epoch-6, step-3941 ---
+2026-12-02 22:54:19 roc_auc: 0.8096
+2026-12-02 22:54:19 pr_auc: 0.2902
+2026-12-02 22:54:19 loss: 0.1448
+2026-12-02 22:54:19 
+2026-12-02 22:54:26 --- Train epoch-7, step-4504 ---
+2026-12-02 22:54:26 loss: 0.1044
+2026-12-02 22:54:26 --- Eval epoch-7, step-4504 ---
+2026-12-02 22:54:26 roc_auc: 0.8156
+2026-12-02 22:54:26 pr_auc: 0.2994
+2026-12-02 22:54:26 loss: 0.1424
+2026-12-02 22:54:26 
+2026-12-02 22:54:32 --- Train epoch-8, step-5067 ---
+2026-12-02 22:54:32 loss: 0.0951
+2026-12-02 22:54:32 --- Eval epoch-8, step-5067 ---
+2026-12-02 22:54:32 roc_auc: 0.8283
+2026-12-02 22:54:32 pr_auc: 0.3326
+2026-12-02 22:54:32 loss: 0.1444
+2026-12-02 22:54:32 New best roc_auc score (0.8283) at epoch-8, step-5067
+2026-12-02 22:54:32 
+2026-12-02 22:54:39 --- Train epoch-9, step-5630 ---
+2026-12-02 22:54:39 loss: 0.0916
+2026-12-02 22:54:39 --- Eval epoch-9, step-5630 ---
+2026-12-02 22:54:39 roc_auc: 0.8206
+2026-12-02 22:54:39 pr_auc: 0.3440
+2026-12-02 22:54:39 loss: 0.1409
+2026-12-02 22:54:39 Loaded best model

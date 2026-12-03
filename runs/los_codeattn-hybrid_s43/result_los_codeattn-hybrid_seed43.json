@@ -1,0 +1,17 @@
+{
+ "task": "los",
+ "model": "codeattn-hybrid",
+ "seed": 43,
+ "epochs": 10,
+ "params": 747649,
+ "layers": 1,
+ "dim": 64,
+ "max_codes": 256,
+ "lr": 0.0003,
+ "train_seconds": 327,
+ "val_auroc": 0.6007,
+ "val_auprc": 0.263,
+ "test_infer_seconds": 1.0,
+ "test_auroc": 0.5948,
+ "test_auprc": 0.2854
+}

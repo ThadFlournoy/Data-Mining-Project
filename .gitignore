@@ -1,0 +1,10 @@
+# data must never be committed (course rule)
+data/
+# environment
+venv/
+.venv/
+__pycache__/
+last.ckpt
+# PyHealth cache, OS files
+.cache/
+.DS_Store
